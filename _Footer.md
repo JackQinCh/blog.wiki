@@ -1,1 +1,1 @@
-&copy; 2018 Jack @ Seattle, WA
+Copyright &copy; 2018 Jack @ Seattle, WA
