@@ -1,1 +1,1 @@
-&copy; 2018 Jack
+&copy; 2018 Jack @ Seattle, WA
