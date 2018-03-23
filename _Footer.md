@@ -1,1 +1,1 @@
-Jack Qin 
+&copy; 2018 Jack
