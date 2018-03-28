@@ -86,3 +86,69 @@
 
 **be concerned about** 关心/担心某事
 > But is he concerned about downsizing?
+
+**Do you mind if I do...?** 你介意我这么做吗？
+> Do you mind if I take it?
+
+**That's not appropriate.** 这太不和时机了。
+
+**That's horrifying.** 这太恐怖了。
+
+**keep a lid on this** 守口如瓶
+> So do you think we could keep a lid on this for now?
+
+**Something just came up.** 突然有点事儿。
+
+**clear desk** 清理桌面
+
+**spill over** 溢出
+> It's all spilling over the edge.
+
+**demarcation** 划界
+
+**We'll see.** 我们拭目以待。/走着瞧吧。
+
+**bring it up** 提出来
+> I even brought it up in my interview.
+
+**bring it on** 来吧！
+> I say bring it on.
+
+**Relax, everything is under control.** 放轻松，所有的都在控制中。
+
+**I deserve a raise.** 我渴望升职。
+
+**role model** 好榜样
+> I think I'm a role model here.
+
+**garner** 积攒
+> I think I garner people's respect.
+
+**It's really beyond words.** 这是无法言表。
+
+**set (or put) the record straight** 辟谣
+> I know there's a rumor out here and I just kinda wanna set the record straight.
+
+**deem it appropriate** 认真考虑
+> Corporate has deemed it appropriate to enforce an ultimatum upon me.
+
+**enforce an ultimatum upon someone** 对...最后通牒
+> Corporate has deemed it appropriate to enforce an ultimatum upon me.
+
+**out of my hands** 不在我的控制中
+> It won't be out of my hands, okay?
+> It could be out of your hands, Micheal.
+
+**be insulted** 受侮辱
+> Frankly, I'm a little bit insulted if you have to keep asking about it. 
+
+**someone has a look that** 某人看起来像是要...
+> You had a look that you wanna ask a question just now.
+
+**He's on to me.** 他在观察我。他知道我在做什么。
+
+**reprimand** 惩罚
+> Can you reprimand him, please?
+
+**Here is the deal, guys.** 这么办吧，大家。
+
