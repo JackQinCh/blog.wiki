@@ -152,3 +152,6 @@
 
 **Here is the deal, guys.** 这么办吧，大家。
 
+**I've always been your biggest flan.** 我一直都是你的宿敌。
+
+**fiance** 未婚夫
