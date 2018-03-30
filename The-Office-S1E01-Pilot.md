@@ -155,3 +155,27 @@
 **I've always been your biggest flan.** 我一直都是你的宿敌。
 
 **fiance** 未婚夫
+
+**vibe** 气氛
+> Have you felt a vibe yet?
+
+**Don't pimp me, alright?** 别拆窜我。
+
+**severance pay** 遣散费
+
+**misconduct** 行为不当
+> gross misconduct
+
+**clean out** 清理
+> Just clean out your desk.
+
+**You've been X'ed punk!** 你被骗了！
+
+**morale boost** 推动士气
+
+**jerk** 混蛋
+> You're jerk!
+
+**cash flow** 资金周转
+
+**
